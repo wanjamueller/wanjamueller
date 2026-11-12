@@ -15,10 +15,12 @@ between users and technology. Now I'm learning to build it myself.
 ## 🛠️ Currently Learning
 
 - ✅ HTML
-- ✅ CSS
-- ✅ JavaScript
-- 🛠️ Typescript, SCSS & Angular ← here right now
-- ⏳ React, vue.js, Python — up next
+- ✅ CSS / SCSS
+- ✅ JavaScript / Typescript
+- ✅ Angular
+- ✅ Supabase
+- 🛠️ React
+- ⏳ vue.js, Python — up next
 
 ---
 
